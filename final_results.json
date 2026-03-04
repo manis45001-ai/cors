@@ -1,0 +1,220 @@
+{
+  "success": false,
+  "totalSuites": 1,
+  "passedSuites": 0,
+  "failedSuites": 1,
+  "totalTests": 28,
+  "passed": 17,
+  "failed": 11,
+  "skipped": 0,
+  "pending": 0,
+  "duration": 40604,
+  "runtimeErrors": [],
+  "testFileResults": [
+    {
+      "file": "/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js",
+      "status": "failed",
+      "duration": 40520,
+      "tests": [
+        {
+          "name": "cors middleware should be a function",
+          "status": "passed",
+          "duration": 3,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware should return middleware function",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware default options should set default headers for GET request",
+          "status": "passed",
+          "duration": 2,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware default options should handle OPTIONS request",
+          "status": "failed",
+          "duration": 5004,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:49:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:39:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware custom origin should set fixed origin",
+          "status": "passed",
+          "duration": 2,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom origin should reject invalid origin",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom origin should allow array of origins",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom origin should allow regex origin",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom origin should handle origin function callback",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom origin should handle origin function callback error",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware custom methods should set custom methods as string",
+          "status": "failed",
+          "duration": 5003,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:135:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:134:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware custom methods should set custom methods as array",
+          "status": "failed",
+          "duration": 5005,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:145:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:134:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware credentials should set credentials header when enabled",
+          "status": "passed",
+          "duration": 7,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware credentials should not set credentials header when disabled",
+          "status": "passed",
+          "duration": 6,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware preflight handling should continue with preflight when enabled",
+          "status": "failed",
+          "duration": 5,
+          "failureMessages": [
+            "Error: expect(jest.fn()).toHaveBeenCalled()\n\nExpected number of calls: >= 1\nReceived number of calls:    0\n    at toHaveBeenCalled (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:183:26)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:174:9)\n    at cors (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:224:17)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:214:15)\n    at originCallback (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:219:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:180:7)    at new Promise (<anonymous>)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware preflight handling should use custom success status",
+          "status": "failed",
+          "duration": 5002,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:188:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:176:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware allowed headers should reflect request headers when not specified",
+          "status": "failed",
+          "duration": 5002,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:200:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:199:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware allowed headers should set custom allowed headers",
+          "status": "failed",
+          "duration": 5003,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:212:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:199:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware exposed headers should set exposed headers",
+          "status": "passed",
+          "duration": 6,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware exposed headers should not set exposed headers when not specified",
+          "status": "passed",
+          "duration": 5,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware max age should set max age",
+          "status": "failed",
+          "duration": 5002,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:244:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:243:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware max age should not set max age when not specified",
+          "status": "failed",
+          "duration": 5003,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:254:5)    at describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:243:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:9:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware options callback should handle async options callback",
+          "status": "passed",
+          "duration": 26,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware options callback should handle options callback error",
+          "status": "passed",
+          "duration": 4,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware edge cases should handle missing origin header",
+          "status": "passed",
+          "duration": 3,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware edge cases should handle empty origin string",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "cors middleware edge cases should handle null origin",
+          "status": "failed",
+          "duration": 3,
+          "failureMessages": [
+            "Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)\n\nExpected: \"Access-Control-Allow-Origin\", \"*\"\n\nNumber of calls: 0\n    at toHaveBeenCalledWith (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:318:35)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:228:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:316:7)    at new Promise (<anonymous>)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "cors middleware edge cases should handle undefined origin",
+          "status": "failed",
+          "duration": 1,
+          "failureMessages": [
+            "Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)\n\nExpected: \"Access-Control-Allow-Origin\", \"*\"\n\nNumber of calls: 0\n    at toHaveBeenCalledWith (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:327:35)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:228:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/lib/index.auto.test.js:325:7)    at new Promise (<anonymous>)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_225e1d16b7bdf596/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        }
+      ],
+      "errors": [
+        "● cors middleware › default options › should handle OPTIONS request\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      47 |     });\n      48 |\n    > 49 |     test('should handle OPTIONS request', (done) => {\n         |     ^\n      50 |       mockReq.method = 'OPTIONS';\n      51 |       const middleware = cors();\n      52 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:49:5)\n      at describe (lib/index.auto.test.js:39:3)"
+      ]
+    }
+  ],
+  "coverageSummary": {
+    "available": true,
+    "note": "Coverage map present in results"
+  },
+  "rawStderr": "FAIL lib/index.auto.test.js (40.52 s)\n  cors middleware\n    ✓ should be a function (3 ms)\n    ✓ should return middleware function (1 ms)\n    default options\n      ✓ should set default headers for GET request (2 ms)\n      ✕ should handle OPTIONS request (5004 ms)\n    custom origin\n      ✓ should set fixed origin (2 ms)\n      ✓ should reject invalid origin (1 ms)\n      ✓ should allow array of origins (1 ms)\n      ✓ should allow regex origin (1 ms)\n      ✓ should handle origin function callback (1 ms)\n      ✓ should handle origin function callback error (1 ms)\n    custom methods\n      ✕ should set custom methods as string (5003 ms)\n      ✕ should set custom methods as array (5005 ms)\n    credentials\n      ✓ should set credentials header when enabled (7 ms)\n      ✓ should not set credentials header when disabled (6 ms)\n    preflight handling\n      ✕ should continue with preflight when enabled (5 ms)\n      ✕ should use custom success status (5002 ms)\n    allowed headers\n      ✕ should reflect request headers when not specified (5002 ms)\n      ✕ should set custom allowed headers (5003 ms)\n    exposed headers\n      ✓ should set exposed headers (6 ms)\n      ✓ should not set exposed headers when not specified (5 ms)\n    max age\n      ✕ should set max age (5002 ms)\n      ✕ should not set max age when not specified (5003 ms)\n    options callback\n      ✓ should handle async options callback (26 ms)\n      ✓ should handle options callback error (4 ms)\n    edge cases\n      ✓ should handle missing origin header (3 ms)\n      ✓ should handle empty origin string (1 ms)\n      ✕ should handle null origin (3 ms)\n      ✕ should handle undefined origin (1 ms)\n\n  ● cors middleware › default options › should handle OPTIONS request\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      47 |     });\n      48 |\n    > 49 |     test('should handle OPTIONS request', (done) => {\n         |     ^\n      50 |       mockReq.method = 'OPTIONS';\n      51 |       const middleware = cors();\n      52 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:49:5)\n      at describe (lib/index.auto.test.js:39:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › custom methods › should set custom methods as string\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      133 |\n      134 |   describe('custom methods', () => {\n    > 135 |     test('should set custom methods as string', (done) => {\n          |     ^\n      136 |       const middleware = cors({ methods: 'GET,POST' });\n      137 |       mockReq.method = 'OPTIONS';\n      138 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:135:5)\n      at describe (lib/index.auto.test.js:134:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › custom methods › should set custom methods as array\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      143 |     });\n      144 |\n    > 145 |     test('should set custom methods as array', (done) => {\n          |     ^\n      146 |       const middleware = cors({ methods: ['GET', 'POST'] });\n      147 |       mockReq.method = 'OPTIONS';\n      148 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:145:5)\n      at describe (lib/index.auto.test.js:134:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › preflight handling › should continue with preflight when enabled\n\n    expect(jest.fn()).toHaveBeenCalled()\n\n    Expected number of calls: >= 1\n    Received number of calls:    0\n\n      181 |         expect(err).toBeUndefined();\n      182 |         expect(mockRes.end).not.toHaveBeenCalled();\n    > 183 |         expect(mockNext).toHaveBeenCalled();\n          |                          ^\n      184 |         done();\n      185 |       });\n      186 |     });\n\n      at toHaveBeenCalled (lib/index.auto.test.js:183:26)\n      at next (lib/index.js:174:9)\n      at cors (lib/index.js:224:17)\n      at cb (lib/index.js:214:15)\n      at originCallback (lib/index.js:219:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:180:7)\n\n  ● cors middleware › preflight handling › should use custom success status\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      186 |     });\n      187 |\n    > 188 |     test('should use custom success status', (done) => {\n          |     ^\n      189 |       const middleware = cors({ optionsSuccessStatus: 200 });\n      190 |       mockReq.method = 'OPTIONS';\n      191 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:188:5)\n      at describe (lib/index.auto.test.js:176:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › allowed headers › should reflect request headers when not specified\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      198 |\n      199 |   describe('allowed headers', () => {\n    > 200 |     test('should reflect request headers when not specified', (done) => {\n          |     ^\n      201 |       mockReq.headers['access-control-request-headers'] = 'X-Custom-Header';\n      202 |       const middleware = cors();\n      203 |       mockReq.method = 'OPTIONS';\n\n      at test (lib/index.auto.test.js:200:5)\n      at describe (lib/index.auto.test.js:199:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › allowed headers › should set custom allowed headers\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      210 |     });\n      211 |\n    > 212 |     test('should set custom allowed headers', (done) => {\n          |     ^\n      213 |       const middleware = cors({ allowedHeaders: ['X-Custom', 'Content-Type'] });\n      214 |       mockReq.method = 'OPTIONS';\n      215 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:212:5)\n      at describe (lib/index.auto.test.js:199:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › max age › should set max age\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      242 |\n      243 |   describe('max age', () => {\n    > 244 |     test('should set max age', (done) => {\n          |     ^\n      245 |       const middleware = cors({ maxAge: 86400 });\n      246 |       mockReq.method = 'OPTIONS';\n      247 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:244:5)\n      at describe (lib/index.auto.test.js:243:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › max age › should not set max age when not specified\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      252 |     });\n      253 |\n    > 254 |     test('should not set max age when not specified', (done) => {\n          |     ^\n      255 |       const middleware = cors();\n      256 |       mockReq.method = 'OPTIONS';\n      257 |       middleware(mockReq, mockRes, (err) => {\n\n      at test (lib/index.auto.test.js:254:5)\n      at describe (lib/index.auto.test.js:243:3)\n      at Object.describe (lib/index.auto.test.js:9:1)\n\n  ● cors middleware › edge cases › should handle null origin\n\n    expect(jest.fn()).toHaveBeenCalledWith(...expected)\n\n    Expected: \"Access-Control-Allow-Origin\", \"*\"\n\n    Number of calls: 0\n\n      316 |       middleware(mockReq, mockRes, (err) => {\n      317 |         expect(err).toBeUndefined();\n    > 318 |         expect(mockRes.setHeader).toHaveBeenCalledWith('Access-Control-Allow-Origin', '*');\n          |                                   ^\n      319 |         done();\n      320 |       });\n      321 |     });\n\n      at toHaveBeenCalledWith (lib/index.auto.test.js:318:35)\n      at next (lib/index.js:228:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:316:7)\n\n  ● cors middleware › edge cases › should handle undefined origin\n\n    expect(jest.fn()).toHaveBeenCalledWith(...expected)\n\n    Expected: \"Access-Control-Allow-Origin\", \"*\"\n\n    Number of calls: 0\n\n      325 |       middleware(mockReq, mockRes, (err) => {\n      326 |         expect(err).toBeUndefined();\n    > 327 |         expect(mockRes.setHeader).toHaveBeenCalledWith('Access-Control-Allow-Origin', '*');\n          |                                   ^\n      328 |         done();\n      329 |       });\n      330 |     });\n\n      at toHaveBeenCalledWith (lib/index.auto.test.js:327:35)\n      at next (lib/index.js:228:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:325:7)\n\nTest Suites: 1 failed, 1 total\nTests:       11 failed, 17 passed, 28 total\nSnapshots:   0 total\nTime:        40.584 s\nRan all test suites.\nTest results written to: __jest_results__.json"
+}
