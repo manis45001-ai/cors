@@ -1,0 +1,90 @@
+{
+  "success": false,
+  "totalSuites": 1,
+  "passedSuites": 0,
+  "failedSuites": 1,
+  "totalTests": 8,
+  "passed": 2,
+  "failed": 6,
+  "skipped": 0,
+  "pending": 0,
+  "duration": 20935,
+  "runtimeErrors": [],
+  "testFileResults": [
+    {
+      "file": "/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js",
+      "status": "failed",
+      "duration": 20768,
+      "tests": [
+        {
+          "name": "middlewareWrapper should exist",
+          "status": "passed",
+          "duration": 5,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should return a middleware function",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should call next() when method is not OPTIONS",
+          "status": "failed",
+          "duration": 6,
+          "failureMessages": [
+            "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 0\n    at toHaveBeenCalledTimes (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:41:24)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:188:7)\n    at cors (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:224:17)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:214:15)\n    at originCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:219:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:39:5)    at new Promise (<anonymous>)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Origin header when method is OPTIONS",
+          "status": "failed",
+          "duration": 5002,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:46:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:25:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Methods header when method is OPTIONS",
+          "status": "failed",
+          "duration": 5003,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:58:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:25:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Credentials header when credentials is true",
+          "status": "failed",
+          "duration": 5002,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:70:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:25:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should call next() when preflightContinue is true",
+          "status": "failed",
+          "duration": 3,
+          "failureMessages": [
+            "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 0\n    at toHaveBeenCalledTimes (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:90:24)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:174:9)\n    at cors (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:224:17)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:214:15)\n    at originCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:219:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:88:5)    at new Promise (<anonymous>)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should end response when preflightContinue is false",
+          "status": "failed",
+          "duration": 5003,
+          "failureMessages": [
+            "Error: thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\nAdd a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n    at test (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:95:3)    at Object.describe (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:25:1)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        }
+      ],
+      "errors": [
+        "● middlewareWrapper › should call next() when method is not OPTIONS\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 0\n\n      39 |     middleware(req, res, (err) => {\n      40 |       expect(err).toBeFalsy();\n    > 41 |       expect(mockNext).toHaveBeenCalledTimes(1);\n         |                        ^\n      42 |       done();\n      43 |     });\n      44 |   });"
+      ]
+    }
+  ],
+  "coverageSummary": {
+    "available": true,
+    "note": "Coverage map present in results"
+  },
+  "rawStderr": "FAIL lib/index.auto.test.js (20.768 s)\n  middlewareWrapper\n    ✓ should exist (5 ms)\n    ✓ should return a middleware function (1 ms)\n    ✕ should call next() when method is not OPTIONS (6 ms)\n    ✕ should set Access-Control-Allow-Origin header when method is OPTIONS (5002 ms)\n    ✕ should set Access-Control-Allow-Methods header when method is OPTIONS (5003 ms)\n    ✕ should set Access-Control-Allow-Credentials header when credentials is true (5002 ms)\n    ✕ should call next() when preflightContinue is true (3 ms)\n    ✕ should end response when preflightContinue is false (5003 ms)\n\n  ● middlewareWrapper › should call next() when method is not OPTIONS\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 0\n\n      39 |     middleware(req, res, (err) => {\n      40 |       expect(err).toBeFalsy();\n    > 41 |       expect(mockNext).toHaveBeenCalledTimes(1);\n         |                        ^\n      42 |       done();\n      43 |     });\n      44 |   });\n\n      at toHaveBeenCalledTimes (lib/index.auto.test.js:41:24)\n      at next (lib/index.js:188:7)\n      at cors (lib/index.js:224:17)\n      at cb (lib/index.js:214:15)\n      at originCallback (lib/index.js:219:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:39:5)\n\n  ● middlewareWrapper › should set Access-Control-Allow-Origin header when method is OPTIONS\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      44 |   });\n      45 |\n    > 46 |   test('should set Access-Control-Allow-Origin header when method is OPTIONS', (done) => {\n         |   ^\n      47 |     const req = mockReq('OPTIONS', { Origin: 'http://example.com' });\n      48 |     const res = mockRes();\n      49 |     const middleware = middlewareWrapper(defaultOptions);\n\n      at test (lib/index.auto.test.js:46:3)\n      at Object.describe (lib/index.auto.test.js:25:1)\n\n  ● middlewareWrapper › should set Access-Control-Allow-Methods header when method is OPTIONS\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      56 |   });\n      57 |\n    > 58 |   test('should set Access-Control-Allow-Methods header when method is OPTIONS', (done) => {\n         |   ^\n      59 |     const req = mockReq('OPTIONS');\n      60 |     const res = mockRes();\n      61 |     const middleware = middlewareWrapper(defaultOptions);\n\n      at test (lib/index.auto.test.js:58:3)\n      at Object.describe (lib/index.auto.test.js:25:1)\n\n  ● middlewareWrapper › should set Access-Control-Allow-Credentials header when credentials is true\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      68 |   });\n      69 |\n    > 70 |   test('should set Access-Control-Allow-Credentials header when credentials is true', (done) => {\n         |   ^\n      71 |     const req = mockReq('OPTIONS');\n      72 |     const res = mockRes();\n      73 |     const options = { ...defaultOptions, credentials: true };\n\n      at test (lib/index.auto.test.js:70:3)\n      at Object.describe (lib/index.auto.test.js:25:1)\n\n  ● middlewareWrapper › should call next() when preflightContinue is true\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 0\n\n      88 |     middleware(req, res, (err) => {\n      89 |       expect(err).toBeFalsy();\n    > 90 |       expect(mockNext).toHaveBeenCalledTimes(1);\n         |                        ^\n      91 |       done();\n      92 |     });\n      93 |   });\n\n      at toHaveBeenCalledTimes (lib/index.auto.test.js:90:24)\n      at next (lib/index.js:174:9)\n      at cors (lib/index.js:224:17)\n      at cb (lib/index.js:214:15)\n      at originCallback (lib/index.js:219:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:88:5)\n\n  ● middlewareWrapper › should end response when preflightContinue is false\n\n    thrown: \"Exceeded timeout of 5000 ms for a test while waiting for `done()` to be called.\n    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout.\"\n\n      93 |   });\n      94 |\n    > 95 |   test('should end response when preflightContinue is false', (done) => {\n         |   ^\n      96 |     const req = mockReq('OPTIONS');\n      97 |     const res = mockRes();\n      98 |     const middleware = middlewareWrapper(defaultOptions);\n\n      at test (lib/index.auto.test.js:95:3)\n      at Object.describe (lib/index.auto.test.js:25:1)\n\nTest Suites: 1 failed, 1 total\nTests:       6 failed, 2 passed, 8 total\nSnapshots:   0 total\nTime:        20.906 s\nRan all test suites.\nTest results written to: __jest_results__.json"
+}

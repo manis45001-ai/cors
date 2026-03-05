@@ -1,0 +1,80 @@
+{
+  "success": false,
+  "totalSuites": 1,
+  "passedSuites": 0,
+  "failedSuites": 1,
+  "totalTests": 8,
+  "passed": 7,
+  "failed": 1,
+  "skipped": 0,
+  "pending": 0,
+  "duration": 734,
+  "runtimeErrors": [],
+  "testFileResults": [
+    {
+      "file": "/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js",
+      "status": "failed",
+      "duration": 617,
+      "tests": [
+        {
+          "name": "middlewareWrapper should exist",
+          "status": "passed",
+          "duration": 4,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should return a middleware function",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should call next() when method is not OPTIONS",
+          "status": "passed",
+          "duration": 4,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Origin header when method is OPTIONS",
+          "status": "passed",
+          "duration": 6,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Methods header when method is OPTIONS",
+          "status": "passed",
+          "duration": 35,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should set Access-Control-Allow-Credentials header when credentials is true",
+          "status": "passed",
+          "duration": 4,
+          "failureMessages": []
+        },
+        {
+          "name": "middlewareWrapper should call next() when preflightContinue is true",
+          "status": "failed",
+          "duration": 3,
+          "failureMessages": [
+            "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 204\nReceived: 200\n    at toBe (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:130:30)\n    at next (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:174:9)\n    at cors (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:224:17)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:214:15)\n    at originCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:219:13)\n    at cb (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:199:9)\n    at optionsCallback (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.js:204:7)\n    at Object.middleware (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/lib/index.auto.test.js:121:5)    at new Promise (<anonymous>)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_e77f61c76f475491/cors/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "middlewareWrapper should end response when preflightContinue is false",
+          "status": "passed",
+          "duration": 3,
+          "failureMessages": []
+        }
+      ],
+      "errors": [
+        "● middlewareWrapper › should call next() when preflightContinue is true\n\n    expect(received).toBe(expected) // Object.is equality\n\n    Expected: 204\n    Received: 200\n\n      128 |       expect(res.setHeader).not.toHaveBeenCalledWith('Content-Length', '0');\n      129 |       // Note: statusCode is set to optionsSuccessStatus even if preflightContinue is true, but res.end() is not called.\n    > 130 |       expect(res.statusCode).toBe(options.optionsSuccessStatus);\n          |                              ^\n      131 |       expect(res.end).not.toHaveBeenCalled();\n      132 |       done();\n      133 |     });"
+      ]
+    }
+  ],
+  "coverageSummary": {
+    "available": true,
+    "note": "Coverage map present in results"
+  },
+  "rawStderr": "FAIL lib/index.auto.test.js\n  middlewareWrapper\n    ✓ should exist (4 ms)\n    ✓ should return a middleware function (1 ms)\n    ✓ should call next() when method is not OPTIONS (4 ms)\n    ✓ should set Access-Control-Allow-Origin header when method is OPTIONS (6 ms)\n    ✓ should set Access-Control-Allow-Methods header when method is OPTIONS (35 ms)\n    ✓ should set Access-Control-Allow-Credentials header when credentials is true (4 ms)\n    ✕ should call next() when preflightContinue is true (3 ms)\n    ✓ should end response when preflightContinue is false (3 ms)\n\n  ● middlewareWrapper › should call next() when preflightContinue is true\n\n    expect(received).toBe(expected) // Object.is equality\n\n    Expected: 204\n    Received: 200\n\n      128 |       expect(res.setHeader).not.toHaveBeenCalledWith('Content-Length', '0');\n      129 |       // Note: statusCode is set to optionsSuccessStatus even if preflightContinue is true, but res.end() is not called.\n    > 130 |       expect(res.statusCode).toBe(options.optionsSuccessStatus);\n          |                              ^\n      131 |       expect(res.end).not.toHaveBeenCalled();\n      132 |       done();\n      133 |     });\n\n      at toBe (lib/index.auto.test.js:130:30)\n      at next (lib/index.js:174:9)\n      at cors (lib/index.js:224:17)\n      at cb (lib/index.js:214:15)\n      at originCallback (lib/index.js:219:13)\n      at cb (lib/index.js:199:9)\n      at optionsCallback (lib/index.js:204:7)\n      at Object.middleware (lib/index.auto.test.js:121:5)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 7 passed, 8 total\nSnapshots:   0 total\nTime:        0.707 s\nRan all test suites.\nTest results written to: __jest_results__.json"
+}
